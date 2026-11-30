@@ -1,5 +1,7 @@
-# VentGauge OTA - Polo GTI 6R (TEST kanali)
+# VentGauge OTA - VW Polo GTI 6R
 
-Gelistirme/test firmware yayin kanali. Sadece derlenmis .bin dosyalari - kaynak kod ozel depoda.
+Test kanalı. Bu depoda yalnızca **şifreli** yazılım güncellemeleri (`.vge`) yayınlanır; kaynak kod burada değildir.
 
-Musteri cihazlari bu kanali KULLANMAZ; varsayilan kararli kanal ventgauge-polo-6r-ota deposudur. Cihazda Ayarlar sayfasindan test kanali secilirse buradan guncelleme alinir.
+- Cihaz, bu deponun en son Release etiketini (`vX.Y.Z`) kendi yazılım sürümüyle karşılaştırır ve daha yeniyse güncellemeyi önerir.
+- `.vge` dosyaları yalnızca VentGauge cihazlarında çözülebilir.
+- `cihazlar.json` (varsa): cihaza özel kanal yönlendirmesi (cihaz ID -> depo adı).
